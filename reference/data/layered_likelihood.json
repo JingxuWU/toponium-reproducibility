@@ -1,0 +1,14 @@
+{
+  "lumi_fb": 3000,
+  "reference_yield_at_138_fb": 3367060.6691915784,
+  "relative_likelihood_range": [
+    6.555768600481522e-68,
+    0.9999999576056441
+  ],
+  "matched_width_points": 2946,
+  "grid_points": 5037,
+  "median_q_by_slice": [
+    2.606591188925212,
+    11.194183910647455
+  ]
+}

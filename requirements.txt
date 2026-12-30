@@ -1,0 +1,15 @@
+# Direct dependencies for CPython 3.13.
+numpy==2.5.2
+scipy==1.18.0
+matplotlib==3.11.1
+cycler==0.12.1
+pillow==12.3.0
+
+# Transitive dependencies from the clean virtual environment.
+contourpy==1.4.0
+fonttools==4.69.1
+kiwisolver==1.5.1
+packaging==26.4
+pyparsing==3.3.4
+python-dateutil==4.0.0
+tzdata==2026.6

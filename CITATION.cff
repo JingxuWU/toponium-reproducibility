@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the accompanying study and the input data linked in DATA_SOURCES.md."
+title: "Exceptional Points and Rate–Shape Identifiability in Pseudoscalar–Toponium Mixing: Reproducibility Package"
+type: software
+authors:
+  - family-names: Wu
+    given-names: Jingxu
+  - family-names: Zhang
+    given-names: Junyi
+  - family-names: Khlopov
+    given-names: Maxim
+  - family-names: Krasnov
+    given-names: Maxim
+abstract: "Analysis code, public input snapshots, numerical benchmarks, and figures for the pseudoscalar–toponium mixing study."
